@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            <%= Restaurant.name %>
+        </title>
+        <style>
+            body {
+                text-align: center;
+            }
+        </style>
+    </head>
+
+    <body>
+        <%- include('./partials/nav') %>
+
+         <h1>Home Page</h1>
+
+         <h2>Restaurant details:</h2>
+         <p>
+            Name: <%= Restaurant.name %>
+         </p>
+         <p>
+            Address: <%= Restaurant.address %>
+         </p>
+         <p>
+            Phone: <%= Restaurant.phone %>
+         </p>
+
+         <h2>Are you asking if the restaurant is open?</h2>
+         <% if(Restaurant.isOpen === true){ %>
+                <p>Yes we are open!</p>
+          <%} else { %>
+                <p>Sorry, we are closed.</p>
+          <%}%>
+    </body>
+
+</html>

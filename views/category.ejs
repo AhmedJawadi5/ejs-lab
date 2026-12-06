@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> <%= category %> </title>
+        <style>
+            body {
+                text-align: center;
+            }
+        </style>
+    </head>
+
+    <body>
+        <%- include("./partials/nav.ejs") %>
+        <h1>Category</h1>
+
+        <% menuItems.forEach( (dish,index) => { %>
+            <h2> Dish <%= index+1 %> </h2>
+            <p> Name: <%= dish.name %> </p>
+            <p> Price: <%= dish.price %> </p>
+            <p> Rating: <%= dish.rating %> </p>
+            <p> Details: <%= dish.details %> </p>
+      <%} ); %>
+
+    </body>
+
+</html>
